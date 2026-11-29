@@ -17,7 +17,11 @@
         "foregroundImage": "./assets/logo.png"
       },
       "permissions": [
-        "android.permission.CAMERA"
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.POST_NOTIFICATIONS"
       ]
     },
     "web": {
@@ -35,7 +39,19 @@
         }
       ],
       "@react-native-community/datetimepicker",
-      "expo-notifications"
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "InkaPark usa tu ubicación para medir tu recorrido mientras tienes abierta la misión."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "InkaPark usa el podómetro para estimar la distancia de tu caminata."
+        }
+      ]
     ],
     "extra": {
       "eas": {
